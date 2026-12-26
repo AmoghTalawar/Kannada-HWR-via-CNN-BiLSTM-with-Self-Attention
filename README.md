@@ -1,0 +1,1 @@
+# Kannada-HWR-via-CNN-BiLSTM-with-Self-Attention.
